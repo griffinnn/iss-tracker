@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISS Real-Time Tracker</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🛰️ International Space Station Tracker</h1>
+        <div class="info-panel">
+            <div class="iss-info">
+                <p><strong>Current Position:</strong></p>
+                <p id="coordinates">Loading...</p>
+                <p id="timestamp">Loading...</p>
+                <p><strong>Speed:</strong> <span id="speed">~27,600 km/h</span></p>
+                <p><strong>Altitude:</strong> <span id="altitude">~408 km</span></p>
+            </div>
+            <div class="status">
+                <div id="status-indicator" class="status-indicator"></div>
+                <span id="status-text">Connecting...</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div id="map"></div>
+        <div class="controls">
+            <button id="center-iss" class="btn">Center on ISS</button>
+            <button id="toggle-tracking" class="btn">Auto-Track: OFF</button>
+            <button id="toggle-orbit" class="btn">Show Orbit: OFF</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Data provided by <a href="http://open-notify.org/" target="_blank">Open Notify API</a></p>
+        <p>Updates every 5 seconds</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
